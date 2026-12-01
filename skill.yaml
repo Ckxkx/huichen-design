@@ -1,0 +1,5 @@
+name: huichen_design
+title: Huichen Design Skill
+description: Take a screenshot of a UI design and turn it into an editable HTML page and a Figma plugin, with controls for color layout and interaction plus a replication prompt and code.
+category: Work and knowledge
+include_in_prompt: true
